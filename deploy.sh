@@ -79,7 +79,7 @@ deploy_production() {
         cd SilentCalc
         git pull origin main
     else
-        git clone https://github.com/your-username/SilentCalc.git
+        git clone git@github.com:apelsincs/SilentCalc.git
         cd SilentCalc
     fi
     
